@@ -5,7 +5,7 @@ permalink: /centerstage/
 classes: wide
 ---
 
-During the 2023–2024 *CENTERSTAGE presented by RTX* season, I served as **Co-Captain, Design Lead, and Drive Coach** for FTC Team 18227, **Area 52** (Plano, Texas). Over the course of the season, our robot **Vulcan** carried the team from North Texas qualifiers to our **first-ever FIRST World Championship** appearance in Houston's Franklin Division.
+During the 2023–2024 *CENTERSTAGE presented by RTX* season, I served as **Co-Captain, Design Lead, and Drive Coach** for FTC Team 18227, **Area 52** (Plano, Texas). Opening our season by sweeping the **B&T League Tournament** alongside **18270 RoboPlayers**—repeating our POWERPLAY dominance to win **Winning Alliance Captain** and **1st Place Inspire Award**—our robot **Vulcan** carried us through North Texas and Texas State to our **first-ever FIRST World Championship** appearance in Houston's Franklin Division.
 
 <div class="stat-strip">
   <div class="stat-card">
@@ -17,8 +17,8 @@ During the 2023–2024 *CENTERSTAGE presented by RTX* season, I served as **Co-C
     <span>Motivate Award (1st Place) · Division Semifinalist (1st Pick)</span>
   </div>
   <div class="stat-card">
-    <strong>North Texas Regional</strong>
-    <span>Finalist Alliance (1st Pick) · Connect Award (2nd Place)</span>
+    <strong>B&amp;T League &amp; Regional</strong>
+    <span>B&amp;T League Winning Alliance Captain &amp; Inspire 1st · North Texas Finalist Alliance &amp; Connect 2nd</span>
   </div>
 </div>
 
