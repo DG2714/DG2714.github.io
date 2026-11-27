@@ -5,95 +5,6 @@ permalink: /powerplay/
 classes: wide
 ---
 
-<!-- === Custom Style Block for Powerplay Page === -->
-<style>
-  .odo-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin: 30px 0;
-  }
-  
-  .odo-item img, .odo-item video {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-  }
-
-  .odo-caption {
-    text-align: center;
-    font-size: 0.9em;
-    color: #555;
-    margin-top: 10px;
-    font-weight: 600;
-  }
-
-  .feature-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    margin: 40px 0;
-    align-items: center;
-  }
-
-  .feature-image img, .feature-image video {
-    width: 100%;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-  }
-
-  .outreach-card {
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    transition: box-shadow 0.3s ease;
-    margin-top: 50px;
-    display: block;
-    text-decoration: none !important;
-  }
-
-  .outreach-card:hover {
-    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
-  }
-
-  .outreach-card img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-  }
-
-  .outreach-content {
-    padding: 25px;
-    color: #333;
-  }
-
-  .outreach-content h3 {
-    margin: 0 0 10px 0;
-    font-size: 1.5em;
-    color: #111;
-  }
-
-  .outreach-content p {
-    margin: 0;
-    font-size: 1.05em;
-    line-height: 1.6;
-    color: #444;
-  }
-
-  @media (max-width: 768px) {
-    .odo-gallery, .feature-section {
-      grid-template-columns: 1fr;
-    }
-    .outreach-card img {
-      height: 200px;
-    }
-  }
-</style>
-<!-- === End of Custom Style Block === -->
-
 ## Custom Odometry Pod Development
 
 My first major project in FTC was developing custom odometry pods to accurately track our robot's position on the field. The design process required multiple iterations to handle the physical demands of the Powerplay arena. 
@@ -148,7 +59,7 @@ After finalizing the odometry pods, I observed a significant bottleneck in our s
     <div class="odo-caption">Final Assembly</div>
   </div>
   <div class="odo-item" style="grid-column: span 2;">
-    <video src="/images/rotating_claw_final.mov" autoplay loop muted playsinline></video>
+    <video src="/images/rotating_claw_final.mp4" autoplay loop muted playsinline></video>
     <div class="odo-caption">Subsystem in Action</div>
   </div>
 </div>
