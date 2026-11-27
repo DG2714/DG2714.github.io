@@ -413,12 +413,37 @@ $surface-btn: #f1f3f5;
   margin: 30px 0;
 }
 
-.media-gallery--2col {
+.media-item,
+.odo-item {
+  img,
+  video {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.media-gallery.media-gallery--2col {
   grid-template-columns: repeat(2, 1fr);
 
   .media-item img,
   .media-item video {
     aspect-ratio: 16 / 10;
+  }
+}
+
+.media-full {
+  margin: 28px 0;
+
+  img,
+  video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   }
 }
 
@@ -447,18 +472,6 @@ $surface-btn: #f1f3f5;
     font-size: 0.9em;
     color: $text-muted;
     line-height: 1.45;
-  }
-}
-
-.media-item,
-.odo-item {
-  img,
-  video {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   }
 }
 

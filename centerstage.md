@@ -100,22 +100,22 @@ My initial architecture separated pixel handling into a **three-stage pipeline**
 <h2 class="section-title">Active Intake Prototyping &amp; Pre-Worlds Trade-Off</h2>
 <hr class="section-divider">
 
-Once the arm-and-claw architecture stabilized, I prototyped an active intake assist mounted ahead of the C-claw to pull pixels in faster without requiring millimeter-level driver alignment. I modeled an initial single-sided compliant finger-wheel assembly (`v1`), built and belt-tested the printed arm subassembly on the shop floor, and iterated to a dual-sided star-wheel geometry (`v2`) engraved for Area 52.
+Once the arm-and-claw architecture stabilized, I prototyped an active intake assist mounted ahead of the C-claw to pull pixels in faster without requiring millimeter-level driver alignment. The first CAD iteration (`v1`) combined **vertical and horizontal bootkickers / compliant stars** to corral pixels from multiple angles. After belt-testing the physical printed arm subassembly on the shop floor, I refined the final CAD (`v2`) to **4x bootkicker wheels mounted vertically only**, packaged cleanly along dual intake rails engraved for Area 52.
 
 Although the active sweep worked during shop testing, the cantilevered hardware transferred noticeable bending strain into our custom **Delrin sideplates** during rapid cycles and wall contact. Prioritizing structural integrity for multi-day championship play, we removed the active intake aid before departing for the World Championship.
 
 <div class="media-gallery">
   <div class="media-item">
     <img src="/images/active_v1.jpg" alt="Active Intake Assist v1 CAD">
-    <div class="media-caption">v1 CAD: Single Compliant Wheel</div>
+    <div class="media-caption">v1 CAD: Vertical &amp; Horizontal Compliant Stars</div>
   </div>
   <div class="media-item">
     <img src="/images/active_v1part.jpg" alt="Active Intake Belt Drive Physical Prototype">
     <div class="media-caption">v1 Hardware: Belt-Driven Arm Test</div>
   </div>
   <div class="media-item">
-    <img src="/images/active_v2.jpg" alt="Active Intake Assist v2 Dual Star-Wheel CAD">
-    <div class="media-caption">v2 CAD: Dual Star-Wheel Geometry</div>
+    <img src="/images/active_v2.jpg" alt="Active Intake Assist v2 4x Vertical Bootkicker Wheels CAD">
+    <div class="media-caption">v2 CAD: 4x Vertical Bootkicker Wheels</div>
   </div>
 </div>
 
@@ -124,20 +124,24 @@ Although the active sweep worked during shop testing, the cantilevered hardware 
 <h2 class="section-title">Drive Coaching &amp; Hexagonal Backdrop Strategy</h2>
 <hr class="section-divider">
 
-Continuing as **Drive Coach**, my strategic workload scaled significantly from POWERPLAY's vertical cones to CENTERSTAGE's **hexagonal Backdrop**. Every match required coordinating three distinct scoring layers simultaneously:
-* **Autonomous Randomization:** Reading the team prop / randomized **Spike Mark** to place purple and yellow pixels on the exact target locations before crossing into TeleOp.
-* **Set Lines &amp; Mosaics:** Calling pixel colors and exact hex coordinates in real time so our two robots built **3-pixel non-white Mosaics** (Green, Yellow, Purple) while crossing horizontal **Set Lines** for bonus points without blocking each other's placements.
-* **Endgame Sequencing:** Timing the transition out of backdrop cycles so both robots cleared the Truss cleanly for **Drone** launches into the Landing Zones and **Rigging** suspension.
-
-<div class="media-gallery media-gallery--2col">
-  <div class="media-item">
-    <img src="/images/strategypizelboard.jpeg" alt="CENTERSTAGE Mosaic and Pixel Cycle Strategy Board">
-    <div class="media-caption">Mosaic Planner: 3 Mosaics &amp; 2 Set Lines Mapped by Cycle</div>
+<div class="feature-section">
+  <div class="feature-text">
+    <p>Continuing as <strong>Drive Coach</strong>, my strategic workload scaled significantly from POWERPLAY's vertical cones to CENTERSTAGE's <strong>hexagonal Backdrop</strong>. Every match required coordinating three distinct scoring layers simultaneously:</p>
+    <ul>
+      <li><strong>Autonomous Randomization:</strong> Reading the team prop / randomized <strong>Spike Mark</strong> to place purple and yellow pixels on the exact target locations before crossing into TeleOp.</li>
+      <li><strong>Set Lines &amp; Mosaics:</strong> Calling pixel colors and exact hex coordinates in real time so our two robots built <strong>3-pixel non-white Mosaics</strong> (Green, Yellow, Purple) while crossing horizontal <strong>Set Lines</strong> for bonus points without blocking each other's placements.</li>
+      <li><strong>Endgame Sequencing:</strong> Timing the transition out of backdrop cycles so both robots cleared the Truss cleanly for <strong>Drone</strong> launches into the Landing Zones and <strong>Rigging</strong> suspension.</li>
+    </ul>
   </div>
-  <div class="media-item">
+  <div class="feature-image">
     <img src="/images/ftcstrategy.jpg" alt="Laminated CENTERSTAGE Field Strategy Whiteboard">
     <div class="media-caption">Dry-Erase Field Map for Pre-Match Alliance Coordination</div>
   </div>
+</div>
+
+<div class="media-full">
+  <img src="/images/strategypizelboard.jpeg" alt="CENTERSTAGE Mosaic and Pixel Cycle Strategy Board">
+  <div class="media-caption">Mosaic Planner: 3 Mosaics &amp; 2 Set Lines Mapped by Cycle</div>
 </div>
 
 ---
@@ -160,8 +164,8 @@ Our preparation paid off on the Franklin Division field: Area 52 posted an **8â€
 
 <div class="media-gallery media-gallery--2col">
   <div class="media-item">
-    <img src="/images/yaku.jpg" alt="Area 52 Collaborating with International Teams Including 19162 YaKu">
-    <div class="media-caption">Cross-Regional Collaboration with FTC 19162 YaKu (Kazakhstan)</div>
+    <img src="/images/yaku.jpg" alt="Area 52 and FTC 19162 YaKu Before Match">
+    <div class="media-caption">Photo Before Our Match Together with FTC 19162 YaKu (Kazakhstan)</div>
   </div>
   <div class="media-item">
     <img src="/images/worlds_semifinal.jpg" alt="Franklin Division Semifinal 1 Match 2 Alliance 4 Lineup">
