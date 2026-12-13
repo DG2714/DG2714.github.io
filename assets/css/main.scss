@@ -485,6 +485,13 @@ $surface-btn: #f1f3f5;
   }
 }
 
+.poster-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 .poster-btn {
   display: inline-block;
   padding: 10px 18px;
@@ -499,6 +506,16 @@ $surface-btn: #f1f3f5;
 
   &:hover {
     background-color: #163a66;
+  }
+}
+
+.poster-btn--outline {
+  background-color: #fff;
+  color: $navy-accent !important;
+  border: 1px solid $navy-accent;
+
+  &:hover {
+    background-color: #eef3f9;
   }
 }
 
