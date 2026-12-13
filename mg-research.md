@@ -27,7 +27,7 @@ Myasthenia Gravis (MG) is an autoimmune neuromuscular disorder in which pathogen
 <h2 class="section-title">Background &amp; Research Journey</h2>
 <hr class="section-divider">
 
-Inspired by a relative living with Myasthenia Gravis, I wanted to investigate whether computational drug design could selectively neutralize disease-causing autoantibodies rather than suppressing a patient's entire immune system. Starting with high school biology and chemistry coursework and no wet-lab access, I joined the **Moxie Scientist** research program and worked over six months under mentor **Dr. Divya Ramamoorthy (PhD, University of South Florida)**.
+Inspired by a relative living with Myasthenia Gravis, I wanted to investigate whether computational drug design could selectively neutralize disease-causing autoantibodies rather than suppressing a patient's entire immune system. Starting with high school biology and chemistry coursework and no wet-lab access, I joined the Moxie Scientist research program and worked over six months under mentor **Dr. Divya Ramamoorthy (PhD, University of South Florida)**.
 
 Self-teaching neuromuscular immunopathology and molecular modeling in **Schr&ouml;dinger Suite** from home, I progressed from an exploratory *in silico* concept to presenting my findings at two American Academy of Neurology conferences.
 
@@ -80,12 +80,11 @@ Following the Annual Meeting, I presented the work as a poster at the **AAN Auto
 
 <div class="poster-callout">
   <div>
-    <h3>AAN Autoimmune Neurology Conference — Poster &amp; Official Abstract</h3>
-    <p>View the full conference poster or read the published abstract on the <a href="https://index.mirasmart.com/AutoImmune2026/PDFfiles/Autoimmune2026-000273.html" target="_blank" rel="noopener">2026 American Academy of Neurology Autoimmune Abstract Website</a>.</p>
+    <h3>AAN Autoimmune Neurology Conference — Official Abstract</h3>
+    <p>Read the published abstract on the <a href="https://index.mirasmart.com/AutoImmune2026/PDFfiles/Autoimmune2026-000273.html" target="_blank" rel="noopener">2026 American Academy of Neurology Autoimmune Abstract Website</a>.</p>
   </div>
   <div class="poster-actions">
-    <a href="/assets/docs/aan_anc_poster.pdf" class="poster-btn" target="_blank" rel="noopener">View Poster (PDF)</a>
-    <a href="https://index.mirasmart.com/AutoImmune2026/PDFfiles/Autoimmune2026-000273.html" class="poster-btn poster-btn--outline" target="_blank" rel="noopener">Abstract Website</a>
+    <a href="https://index.mirasmart.com/AutoImmune2026/PDFfiles/Autoimmune2026-000273.html" class="poster-btn" target="_blank" rel="noopener">Abstract Website</a>
   </div>
 </div>
 
