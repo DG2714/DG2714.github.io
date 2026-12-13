@@ -5,5 +5,12 @@ main:
     url: /resume/
   - title: "Robotics"
     url: /robotics/
+    children:
+      - title: "FIRST Robotics"
+        url: /first/
+      - title: "Combat Robotics"
+        url: /combat/
+      - title: "PLTW Projects"
+        url: /pltw/
   - title: "Research"
     url: /research/

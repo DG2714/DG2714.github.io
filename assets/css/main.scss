@@ -23,6 +23,93 @@ $surface-light: #f9f9f9;
 $surface-btn: #f1f3f5;
 
 // --------------------------------------------------------------------------
+// Header Navigation Dropdown (Robotics Sub-Menu)
+// --------------------------------------------------------------------------
+
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .visible-links {
+  overflow: visible !important;
+}
+
+.masthead__menu-item--has-dropdown {
+  position: relative;
+
+  .nav-caret {
+    font-size: 0.72em;
+    margin-left: 2px;
+    vertical-align: middle;
+  }
+
+  .nav-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 1rem;
+    min-width: 195px;
+    margin: 0;
+    padding: 6px 0;
+    list-style: none;
+    background-color: #fff;
+    border: 1px solid $border-card;
+    border-top: 3px solid $navy-accent;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    z-index: 100;
+
+    li {
+      margin: 0;
+      padding: 0;
+      display: block;
+    }
+
+    a {
+      display: block !important;
+      margin: 0 !important;
+      padding: 9px 16px !important;
+      font-size: 0.9em;
+      font-weight: 500;
+      color: $text-body !important;
+      white-space: nowrap;
+      text-decoration: none;
+
+      &::before {
+        display: none !important;
+      }
+
+      &:hover {
+        background-color: $surface-btn;
+        color: $navy-accent !important;
+      }
+    }
+  }
+
+  &:hover > .nav-dropdown,
+  &:focus-within > .nav-dropdown {
+    display: block;
+  }
+}
+
+.greedy-nav .hidden-links .masthead__menu-item--has-dropdown {
+  .nav-dropdown {
+    display: block;
+    position: static;
+    min-width: 0;
+    padding: 0 0 4px 14px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+
+    a {
+      padding: 6px 12px !important;
+      font-size: 0.88em;
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
 // Global Layout & Hero Overrides
 // --------------------------------------------------------------------------
 
