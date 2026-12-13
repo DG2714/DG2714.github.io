@@ -14,3 +14,10 @@ main:
         url: /pltw/
   - title: "Research"
     url: /research/
+    children:
+      - title: "Myasthenia Gravis"
+        url: /mg-research/
+      - title: "AI in Agriculture"
+        url: /ai-agriculture/
+      - title: "Piezoelectrics"
+        url: /piezo-lattice/
