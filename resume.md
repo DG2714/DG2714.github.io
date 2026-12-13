@@ -6,7 +6,7 @@ classes: wide
 author_profile: false
 ---
 
-I am a senior at Dr. Justin Wakeland High School in Frisco, Texas, pursuing Mechanical Engineering with a background across competitive robotics leadership (FTC, FRC, and 1-lb Combat Robotics), finite element analysis of piezoelectric structures, computational drug discovery, and STEM education outreach.
+I am a senior at Dr. Justin Wakeland High School in Frisco, Texas, pursuing Mechanical Engineering with experience across competitive robotics leadership (FTC, FRC, and 1-lb Combat Robotics), computational drug discovery, and STEM education outreach.
 
 <div class="poster-callout">
   <div>
@@ -19,6 +19,6 @@ I am a senior at Dr. Justin Wakeland High School in Frisco, Texas, pursuing Mech
   </div>
 </div>
 
-<div class="pdf-embed-wrap">
-  <iframe src="/assets/docs/Dev_Gavande_Resume.pdf#view=FitH" title="Dev Gavande Resume PDF"></iframe>
+<div class="pdf-embed-wrap fitvidsignore">
+  <iframe class="fitvidsignore" src="/assets/docs/Dev_Gavande_Resume.pdf#view=FitH" title="Dev Gavande Resume PDF" width="100%" height="1080" style="width: 100%; height: 1080px; border: 0; display: block;"></iframe>
 </div>
