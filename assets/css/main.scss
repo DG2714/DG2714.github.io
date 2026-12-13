@@ -562,6 +562,11 @@ $surface-btn: #f1f3f5;
   margin: 28px 0;
 }
 
+.press-grid.press-grid--stacked {
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
 .press-card {
   border: 1px solid $border-light;
   border-radius: 8px;

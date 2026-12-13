@@ -5,12 +5,12 @@ permalink: /mg-research/
 classes: wide
 ---
 
-Myasthenia Gravis (MG) is an autoimmune neuromuscular disorder in which pathogenic IgG1 autoantibodies attack the nicotinic acetylcholine receptor (nAChR) at the neuromuscular junction, leading to progressive skeletal muscle weakness, double vision, difficulty swallowing, and in severe cases, respiratory crisis. Through the **Moxie Scientist** research program, I computationally designed soluble nanobody peptide decoys ("pepenzymes") engineered to intercept these pathogenic antibodies in the bloodstream before they damage muscle receptors—offering a targeted alternative to broad immunosuppression.
+Myasthenia Gravis (MG) is an autoimmune neuromuscular disorder in which pathogenic IgG1 autoantibodies attack the nicotinic acetylcholine receptor (nAChR) at the neuromuscular junction, leading to progressive skeletal muscle weakness, double vision, difficulty swallowing, and in severe cases, respiratory crisis. Working under a computational research mentor, I designed soluble nanobody peptide decoys ("pepenzymes") engineered to intercept these pathogenic antibodies in the bloodstream before they damage muscle receptors—offering a targeted alternative to broad immunosuppression.
 
 <div class="stat-strip">
   <div class="stat-card">
     <strong>~2.25× Affinity Gain</strong>
-    <span>Predicted antibody binding improved from &minus;29.36 kcal/mol (native receptor loop) to &minus;67.38 kcal/mol</span>
+    <span>Computational modeling predicted more than double the antibody-binding affinity of the native receptor</span>
   </div>
   <div class="stat-card">
     <strong>AAN Oral &amp; ANC Poster</strong>
@@ -24,27 +24,27 @@ Myasthenia Gravis (MG) is an autoimmune neuromuscular disorder in which pathogen
 
 ---
 
-<h2 class="section-title">Background &amp; Moxie Scientist Journey</h2>
+<h2 class="section-title">Background &amp; Research Journey</h2>
 <hr class="section-divider">
 
-Inspired by a relative living with Myasthenia Gravis, I wanted to investigate whether computational drug design could selectively neutralize disease-causing autoantibodies rather than suppressing a patient's entire immune system. Starting with only high school biology and chemistry coursework and no wet-lab access, I joined the **Moxie Scientist** research program and worked over six months under mentor **Dr. Divya Ramamoorthy (PhD, University of South Florida)**.
+Inspired by a relative living with Myasthenia Gravis, I wanted to investigate whether computational drug design could selectively neutralize disease-causing autoantibodies rather than suppressing a patient's entire immune system. Starting with high school biology and chemistry coursework and no wet-lab access, I joined the **Moxie Scientist** research program and worked over six months under mentor **Dr. Divya Ramamoorthy (PhD, University of South Florida)**.
 
-Self-teaching neuromuscular immunopathology and molecular modeling in **Schr&ouml;dinger Suite (Maestro &amp; BioLuminate)** from home, I progressed from an exploratory *in silico* study to presenting at two American Academy of Neurology conferences and completing a 20-page Regeneron STS manuscript.
+Self-teaching neuromuscular immunopathology and molecular modeling in **Schr&ouml;dinger Suite** from home, I progressed from an exploratory *in silico* concept to presenting my findings at two American Academy of Neurology conferences.
 
 ---
 
-<h2 class="section-title">How the Antibody Trap Works</h2>
+<h2 class="section-title">Project Summary: The Antibody Trap Concept</h2>
 <hr class="section-divider">
 
 <div class="feature-section">
   <div class="feature-image">
-    <img src="/images/mg_research_cover.jpg" alt="Molecular surface visualization of Decoy Molecule 2 bound to autoantibody Fab35">
-    <div class="media-caption">Engineered decoy construct bound in the pathogenic antibody binding groove (modeled from PDB: 5HBT)</div>
+    <img src="/images/mg_research_cover.jpg" alt="Molecular surface visualization of an engineered decoy bound to a pathogenic antibody">
+    <div class="media-caption">Computational visualization of the engineered decoy bound to a pathogenic anti-AChR antibody</div>
   </div>
   <div class="feature-text">
     <h3>Intercepting Autoantibodies Before They Hit Muscle</h3>
-    <p>In 80&ndash;85% of MG patients, pathogenic IgG1 autoantibodies cross-link nAChR receptors, trigger complement-mediated membrane lysis, or physically block acetylcholine signaling. Current treatments either manage symptoms temporarily or rely on broad immunosuppression and non-selective antibody clearance.</p>
-    <p>Using the crystal structure of the human nAChR &alpha;1-subunit bound to a patient-representative antibody (<strong>PDB ID: 5HBT</strong>), I isolated the primary binding hotspot targeted by ~60&ndash;65% of MG autoantibodies and used BioLuminate residue scanning and Prime MM-GBSA energy calculations to engineer a rigid, non-natural amino acid-stabilized decoy. The final design locks into a pre-organized shape that binds pathogenic IgG1 with <strong>~2.25-fold higher affinity</strong> than the native receptor, laying the computational foundation for future molecular dynamics, peptide synthesis, and wet-lab validation.</p>
+    <p>In most MG patients, pathogenic autoantibodies attack acetylcholine receptors on muscle cells, disrupting nerve-to-muscle signaling. Existing therapies typically either manage symptoms temporarily or suppress broader immune function.</p>
+    <p>Using publicly available protein structural data and computational modeling in Schr&ouml;dinger, I engineered a soluble decoy designed to mimic the receptor's antibody-binding surface and act as a selective intravascular "antibody trap." In simulations, the optimized candidate achieved <strong>~2.25-fold stronger predicted antibody binding</strong> than the native receptor, setting up a targeted therapeutic concept aimed at neutralizing disease-causing antibodies before they reach the neuromuscular junction.</p>
   </div>
 </div>
 
@@ -76,7 +76,7 @@ In April 2026, I presented the initial findings as the opening speaker in the *U
 <h2 class="section-title">AAN Autoimmune Neurology Conference (ANC) Poster</h2>
 <hr class="section-divider">
 
-Following the Annual Meeting, I presented the expanded decoy optimization work as a poster at the **AAN Autoimmune Neurology Conference (ANC)** and had the opportunity to discuss the targeted antibody-trap concept directly with **Dr. James Howard**, one of the field's foremost Myasthenia Gravis clinical researchers.
+Following the Annual Meeting, I presented the work as a poster at the **AAN Autoimmune Neurology Conference (ANC)** and had the opportunity to discuss the targeted antibody-trap concept directly with **Dr. James Howard**, one of the field's foremost Myasthenia Gravis clinical researchers.
 
 <div class="poster-callout">
   <div>
@@ -95,8 +95,8 @@ Following the Annual Meeting, I presented the expanded decoy optimization work a
     <div class="media-caption">Poster session walkthrough at the AAN Autoimmune Neurology Conference</div>
   </div>
   <div class="media-item">
-    <img src="/images/aan_anc_poster_2.jpg" alt="Explaining Prime MM-GBSA results and AIB decoy design at Poster 56">
-    <div class="media-caption">Reviewing Prime MM-GBSA binding affinity data with attendees</div>
+    <img src="/images/aan_anc_poster_2.jpg" alt="Discussing computational decoy research at the AAN Autoimmune Neurology Conference">
+    <div class="media-caption">Discussing computational findings with conference attendees</div>
   </div>
   <div class="media-item">
     <img src="/images/aan_anc_dr_howard.jpg" alt="Dev Gavande speaking with Dr. James Howard at the AAN Autoimmune Neurology Conference">
@@ -109,7 +109,7 @@ Following the Annual Meeting, I presented the expanded decoy optimization work a
 <h2 class="section-title">Publications &amp; Industry Coverage</h2>
 <hr class="section-divider">
 
-<div class="press-grid">
+<div class="press-grid press-grid--stacked">
 
   <div class="press-card">
     <div class="press-header">
