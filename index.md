@@ -13,7 +13,7 @@ author_profile: false
 
 <h2 class="section-title first-title">Background</h2>
 <hr class="section-divider">
-<p>My name is Dev Gavande. I am a high school senior and aspiring mechanical engineer based in Frisco, Texas. My technical experience spans custom hardware fabrication and drivetrain design for competitive robotics, alongside finite element analysis of piezoelectric micro-structures. Independently, I conduct computational structural protein modeling for neurological drug discovery. This portfolio details my ongoing engineering projects and academic research. For a comprehensive overview of my background, please visit my <a href="/about/">About Me</a> page.</p>
+<p>My name is Dev Gavande. I am a high school senior and aspiring mechanical engineer based in Frisco, Texas. My technical experience spans custom hardware fabrication and drivetrain design for competitive robotics, alongside finite element analysis of piezoelectric micro-structures. Independently, I conduct computational structural protein modeling for neurological drug discovery. This portfolio details my ongoing engineering projects and academic research. For a quick overview of my activities and experience, view my <a href="/resume/">Resume</a>.</p>
 
 <h2 class="section-title">Quick Links</h2>
 <hr class="section-divider">

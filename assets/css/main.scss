@@ -636,6 +636,22 @@ $surface-btn: #f1f3f5;
   }
 }
 
+.pdf-embed-wrap {
+  border: 1px solid $border-light;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  background-color: $surface-light;
+  margin: 24px 0;
+
+  iframe {
+    width: 100%;
+    height: 950px;
+    border: 0;
+    display: block;
+  }
+}
+
 .stat-strip {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -790,6 +806,10 @@ $surface-btn: #f1f3f5;
 
   .outreach-card img {
     height: 200px;
+  }
+
+  .pdf-embed-wrap iframe {
+    height: 600px;
   }
 }
 
