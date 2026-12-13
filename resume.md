@@ -11,7 +11,7 @@ I am a senior at Dr. Justin Wakeland High School in Frisco, Texas, pursuing Mech
 <div class="poster-callout">
   <div>
     <h3>Dev Gavande — Curriculum Vitae / Resume</h3>
-    <p>Two-page overview of education, engineering leadership, research publications, technical skills, and awards.</p>
+    <p>One-page overview of education, engineering leadership, research publications, technical skills, and awards.</p>
   </div>
   <div class="poster-actions">
     <a href="/assets/docs/Dev_Gavande_Resume.pdf" class="poster-btn" target="_blank" rel="noopener">Open PDF</a>
