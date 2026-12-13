@@ -15,7 +15,6 @@ I am a senior at Dr. Justin Wakeland High School in Frisco, Texas, pursuing Mech
   </div>
   <div class="poster-actions">
     <a href="/assets/docs/Dev_Gavande_Resume.pdf" class="poster-btn" target="_blank" rel="noopener">Open PDF</a>
-    <a href="/assets/docs/Dev_Gavande_Resume.pdf" class="poster-btn poster-btn--outline" download>Download PDF</a>
   </div>
 </div>
 
